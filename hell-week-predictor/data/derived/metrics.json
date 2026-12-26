@@ -1,0 +1,101 @@
+{
+ "n_students": 28785,
+ "n_registrations": 32593,
+ "n_modules": 7,
+ "n_presentations": 22,
+ "n_assessments": 206,
+ "n_vle_rows": 10655280,
+ "n_vle_clicks": 39605099,
+ "n_deadlines_with_hours": 159,
+ "type_shapes": {
+  "CMA": [
+   0.3986,
+   0.187,
+   0.1506,
+   0.0898,
+   0.0575
+  ],
+  "Exam": [
+   0.2513,
+   0.1597,
+   0.1732,
+   0.1973,
+   0.1764
+  ],
+  "TMA": [
+   0.2924,
+   0.2068,
+   0.2014,
+   0.1556,
+   0.0942
+  ]
+ },
+ "concentration": {
+  "share_of_pre_deadline_work_in_final_14_days": 0.522,
+  "share_of_pre_deadline_work_in_final_7_days": 0.3226
+ },
+ "student_weeks": {
+  "mean_clicks_deadline_week": 80.8,
+  "mean_clicks_other_week": 60.3,
+  "pct_more_clicks_in_deadline_weeks": 34.0,
+  "mean_active_days_deadline_week": 3.3,
+  "mean_active_days_other_week": 2.84,
+  "pct_more_active_days_in_deadline_weeks": 16.2
+ },
+ "shared_date_owner": "longest",
+ "type_shapes_shipped_labels": {
+  "CMA": [
+   0.3666,
+   0.1808,
+   0.1583,
+   0.1215,
+   0.084
+  ],
+  "Exam": [
+   0.0882,
+   0.131,
+   0.1857,
+   0.2794,
+   0.305
+  ],
+  "TMA": [
+   0.2924,
+   0.2068,
+   0.2014,
+   0.1556,
+   0.0942
+  ]
+ },
+ "cohort_2013B": {
+  "weeks": 34,
+  "registrations": 4684,
+  "distinct_students": 4679,
+  "mean_pressure": 0.9477,
+  "worst_week": 7,
+  "worst_pressure": 1.4323
+ },
+ "cohort_2013J": {
+  "weeks": 38,
+  "registrations": 8845,
+  "distinct_students": 8830,
+  "mean_pressure": 0.9587,
+  "worst_week": 7,
+  "worst_pressure": 1.3693
+ },
+ "cohort_2014B": {
+  "weeks": 34,
+  "registrations": 7804,
+  "distinct_students": 7333,
+  "mean_pressure": 0.9535,
+  "worst_week": 3,
+  "worst_pressure": 1.3585
+ },
+ "cohort_2014J": {
+  "weeks": 38,
+  "registrations": 11260,
+  "distinct_students": 10670,
+  "mean_pressure": 0.9541,
+  "worst_week": 3,
+  "worst_pressure": 1.4133
+ }
+}

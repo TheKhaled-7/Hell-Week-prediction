@@ -1,0 +1,4 @@
+type,week_1_corrected,week_2_corrected,week_3_corrected,week_4_corrected,week_5_corrected,week_1_shipped,week_2_shipped,week_3_shipped,week_4_shipped,week_5_shipped
+CMA,0.3986,0.187,0.1506,0.0898,0.0575,0.3666,0.1808,0.1583,0.1215,0.084
+Exam,0.2513,0.1597,0.1732,0.1973,0.1764,0.0882,0.131,0.1857,0.2794,0.305
+TMA,0.2924,0.2068,0.2014,0.1556,0.0942,0.2924,0.2068,0.2014,0.1556,0.0942
